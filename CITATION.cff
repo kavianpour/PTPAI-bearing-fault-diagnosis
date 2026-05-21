@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the article below."
+title: "A partial-imbalance robust domain adaptation framework for bearing fault diagnosis using physics-informed deep learning"
+authors:
+  - family-names: Kavianpour
+    given-names: Mohammadreza
+    affiliation: "Tarbiat Modares University, Tehran, Iran"
+  - family-names: Kavianpour
+    given-names: Parisa
+    affiliation: "University of Mazandaran, Babolsar, Iran"
+  - family-names: Ramezani
+    given-names: Amin
+    affiliation: "Tarbiat Modares University, Tehran, Iran; Baylor College of Medicine, USA"
+  - family-names: Beheshti
+    given-names: "Mohammad T. H."
+    affiliation: "Tarbiat Modares University, Tehran, Iran"
+preferred-citation:
+  type: article
+  title: "A partial-imbalance robust domain adaptation framework for bearing fault diagnosis using physics-informed deep learning"
+  authors:
+    - family-names: Kavianpour
+      given-names: Mohammadreza
+    - family-names: Kavianpour
+      given-names: Parisa
+    - family-names: Ramezani
+      given-names: Amin
+    - family-names: Beheshti
+      given-names: "Mohammad T. H."
+  journal: "Measurement"
+  volume: 257
+  start: 118890
+  year: 2026
+  doi: "10.1016/j.measurement.2025.118890"
